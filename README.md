@@ -6,4 +6,4 @@
 ```[OUT_FILE]``` the path to the output video file, optional (by default, the output is the file name with the prefix MOSH_ in the working directory)
 
 ## Dependency
-[FFmpeg](https://ffmpeg.org/), must be in the PATH
+[FFmpeg and FFprobe](https://ffmpeg.org/), must be in the PATH
